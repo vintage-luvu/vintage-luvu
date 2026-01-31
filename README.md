@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi i'm 17y/o high school student in Japan also engineer 👋
+
+
 
 <!--
 **vintage-luvu/vintage-luvu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
